@@ -4,9 +4,9 @@
   "description": "A professional task management application with authentication and real-time updates",
   "main": "dist/server.js",
   "scripts": {
-    "dev": "tsx watch src/server.ts",
-    "build": "tsc",
-    "start": "node dist/server.js",
+    "dev": "node init && tsx watch src/server.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/server.js",
     "seed": "tsx src/seeders/blogSeeder.ts",
     "test": "jest",
     "test:watch": "jest --watch",
